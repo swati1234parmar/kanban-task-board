@@ -1,16 +1,119 @@
-# React + Vite
+# Interactive Kanban Task Management Board
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Kanban Task Management application built with React JS.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Core Features
 
-## React Compiler
+* Kanban Board
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+  * To Do
+  * In Progress
+  * Done
 
-## Expanding the ESLint configuration
+* Add New Task
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Delete Task
+
+* Drag & Drop Support
+
+* Search Tasks
+
+* Statistics Dashboard
+
+* Theme Toggle (Light / Dark)
+
+* Local Storage Persistence
+
+* API Integration
+
+* Loading & Error Handling
+
+### Animations
+
+* Task Creation → Fade In + Slide Up
+* Task Deletion → Scale Down + Fade Out
+* Smooth Drag & Drop
+* Animated UI Interactions
+
+
+
+---
+
+## Technologies Used
+
+* React JS
+* Vite
+* Framer Motion
+* Context API
+* React Hooks
+* LocalStorage
+* JSONPlaceholder API
+* CSS3
+
+---
+
+## React Concepts Used
+
+* useState
+* useEffect
+* useMemo
+* useCallback
+* Context API
+* Custom Hooks
+
+---
+
+## Project Structure
+
+src/
+
+components/
+
+hooks/
+
+context/
+
+services/
+
+assets/
+
+App.jsx
+
+---
+
+## Installation
+
+Clone repository:
+
+git clone REPOSITORY_URL
+
+Install:
+
+npm install
+
+Run:
+
+npm run dev
+
+Build:
+
+npm run build
+
+---
+
+## Assumptions
+
+* Tasks persist using localStorage.
+* API data loads only first time.
+* Search filters task title.
+* Theme persists across refresh.
+
+---
+
+## Deployment
+
+Live URL:
+
+ADD_VERCEL_URL_HERE
