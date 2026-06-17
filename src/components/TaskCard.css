@@ -1,0 +1,35 @@
+.task-card{
+background: #dbe1ff;
+margin-top: 4px;
+padding:18px;
+border-radius:16px;
+box-shadow:
+0 8px 30px
+rgba(0,0,0,0.08);
+cursor:grab;
+}
+
+.task-card:active{
+cursor:grabbing;
+}
+
+.delete-btn{
+margin-top:15px;
+width:100%;
+padding:12px;
+border:none;
+border-radius:10px;
+background:
+linear-gradient(
+135deg,
+#ff5a5a,
+#ff0000
+);
+color:white;
+cursor:pointer;
+}
+
+body.dark .task-card{
+background:#1e293b;
+color:white;
+}

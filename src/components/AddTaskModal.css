@@ -1,0 +1,74 @@
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-box {
+  position: relative;
+  width: 420px;
+  padding: 35px;
+  background: white;
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 50%;
+  background: #f4f4f4;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.close-btn:hover {
+  background: #e5e5e5;
+}
+
+.modal-box input,
+.modal-box select {
+  height: 52px;
+  padding: 0 15px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+.modal-box button:last-child {
+  height: 52px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #6c63ff, #7f56d9);
+  color: white;
+  cursor: pointer;
+}
+
+body.dark .modal-box {
+  background: #1e293b;
+  color: white;
+}
+
+body.dark input,
+body.dark select {
+  background: #0f172a;
+  color: white;
+  border: none;
+}
+
+body.dark .close-btn {
+  background: #334155;
+  color: white;
+}
