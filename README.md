@@ -113,7 +113,8 @@ npm run build
 ---
 
 ## Deployment
+GitHub Repository:
+https://github.com/swati1234parmar/kanban-task-board
 
 Live URL:
-
-ADD_VERCEL_URL_HERE
+https://kanban-task-board-liart.vercel.app/
